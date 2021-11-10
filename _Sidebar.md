@@ -9,8 +9,8 @@
 ## 🗓 Logboek
 ### Week 1
 [Dag 1](https://github.com/ROEL2407/frontend-data/wiki/Dag-1-(08-11-2021))<br />
-[Dag 2]()<br />
-[Dag 3]()<br />
+[Dag 2](https://github.com/ROEL2407/frontend-data/wiki/Dag-2-(09-11-2021))<br />
+[Dag 3](https://github.com/ROEL2407/frontend-data/wiki/Dag-3-(10-11-2021))<br />
 [Dag 4]()<br />
 [Dag 5]()
 ### Week 2
