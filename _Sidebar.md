@@ -14,7 +14,7 @@
 [Dag 4](https://github.com/ROEL2407/frontend-data/wiki/Dag-4-(11-11-2021))<br />
 [Dag 5](https://github.com/ROEL2407/frontend-data/wiki/Dag-5-(12-11-2021))
 ### Week 2
-[Dag 6]()<br />
+[Dag 6](https://github.com/ROEL2407/frontend-data/wiki/Dag-6-(15-11-2021))<br />
 [Dag 7]()<br />
 [Dag 8]()<br />
 [Dag 9]()<br />
