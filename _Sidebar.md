@@ -3,7 +3,7 @@
 [Doel]()<br />
 [Proces]()<br />
 [Peer review](https://github.com/ROEL2407/frontend-data/wiki/Peer-Review)<br />
-[Rubric]()<br />
+[Rubric](https://github.com/ROEL2407/frontend-data/wiki/Rubric)<br />
 [Wat had ik nog willen maken?]()
 
 ## 🗓 Logboek
