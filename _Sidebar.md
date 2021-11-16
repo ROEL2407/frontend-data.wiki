@@ -2,7 +2,7 @@
 ## 📋 Project
 [Doel]()<br />
 [Proces]()<br />
-[Peer review]()<br />
+[Peer review](https://github.com/ROEL2407/frontend-data/wiki/Peer-Review)<br />
 [Rubric]()<br />
 [Wat had ik nog willen maken?]()
 
