@@ -1,6 +1,11 @@
 Ik heb een Peer Review gedaan samen met mijn mede student Marloes. Hierbij hebben we gekeken naar elkaars repository.
 De punten die ik te verbeteren heb zijn:
-* 
+* Code is erg netjes en overzichtelijk
+* Goed gebruikt gemaakt van comments en functies
+* Uitgebreide readme, misschien nog het eindproduct toevoegen? 
+* Wiki links werken niet
+* Duidelijke wiki
+* Ongebruikte uitgecommente code weghalen
 
 Punten die ik gegeven heb om te verbeteren zijn:
 * ReadMe maken
