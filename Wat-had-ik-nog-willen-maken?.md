@@ -1,0 +1,1 @@
+Wat ik nog had willen maken was dat mijn stacked bar chart werkend was, hier was helaas te weinig tijd en kennis voor.
