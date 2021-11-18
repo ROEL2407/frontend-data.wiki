@@ -8,11 +8,16 @@ naar
 ``` 
 of 
 ```js
-.rangeRoundBands([10, width-10], 0.02)
-;
+.rangeRoundBands([10, width-10], 0.02);
 ```
 naar
 ```js
     .rangeRound([10, width - 10])
     .padding(0.02);
 ```
+
+Hierna heb ik meedere functies zoals ``` .stack() ``` of ```.ticks(5)
+  .tickSize(-width, 0, 0)
+  .tickFormat( function(d) { return d } );
+```
+op moeten zoeken om te kijken of ik deze nodig had
