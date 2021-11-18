@@ -1,1 +1,1 @@
-Wat ik nog had willen maken was dat mijn stacked bar chart werkend was, hier was helaas te weinig tijd en kennis voor.
+Wat ik nog had willen maken was dat mijn stacked bar chart werkend was, hier was helaas te weinig tijd en kennis voor. Wat ik ook nog had willen doen is mijn filter functies refactoren tot 1 functie die kijkt welke radiobutton is ingedrukt, waarna de informatie gefilterd wordt.
