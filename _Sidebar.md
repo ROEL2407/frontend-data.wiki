@@ -21,4 +21,5 @@
 Dag 10: Eindbeoordeling
 
 ## 🎓 Research
-[Color scaling](https://github.com/ROEL2407/frontend-data/wiki/Scale-colors-based-on-type)
+[Color scaling](https://github.com/ROEL2407/frontend-data/wiki/Scale-colors-based-on-type)<br />
+[D3 stacked bar chart](https://github.com/ROEL2407/frontend-data/wiki/Stacked-bar-charts-in-D3)
