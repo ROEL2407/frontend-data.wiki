@@ -7,4 +7,11 @@ Omdat ik mijn Pokémon ook een type meegeef wilde ik daarop de kleuren schalen, 
 5. Mijn docent Robert
 
 Link 1 heb ik gebruikt om de basic manier te vinden om kleuren te schalen.
-Link 2 heb ik gebruikt om de scaling functie beter te begrijpen
+
+Link 2 heb ik gebruikt om de scaling functie beter te begrijpen.
+
+Link 3 heb ik gebruikt om te kijken welke kleur schema's ik kon gebruiken per type Pokémon.
+
+Link 4 heb ik gebruikt om domain en ranges beter te begrijpen.
+
+Link 5 en dus mijn docent Robert heb ik gevraagd voor uitleg over hoe ik precies de kleuren op een bar kan zetten als het een bepaald type Pokémon is.
