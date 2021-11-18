@@ -1,7 +1,7 @@
 ## 🏠 [Home](https://github.com/ROEL2407/frontend-data/wiki)
 ## 📋 Project
 [Doel](https://github.com/ROEL2407/frontend-data/wiki/Doel)<br />
-[Proces]()<br />
+[Proces](https://github.com/ROEL2407/frontend-data/wiki/Proces)<br />
 [Peer review](https://github.com/ROEL2407/frontend-data/wiki/Peer-Review)<br />
 [Rubric](https://github.com/ROEL2407/frontend-data/wiki/Rubric)<br />
 [Wat had ik nog willen maken?]()
