@@ -4,7 +4,7 @@
 [Proces](https://github.com/ROEL2407/frontend-data/wiki/Proces)<br />
 [Peer review](https://github.com/ROEL2407/frontend-data/wiki/Peer-Review)<br />
 [Rubric](https://github.com/ROEL2407/frontend-data/wiki/Rubric)<br />
-[Wat had ik nog willen maken?]()
+[Wat had ik nog willen maken?](https://github.com/ROEL2407/frontend-data/wiki/Wat-had-ik-nog-willen-maken%3F)
 
 ## 🗓 Logboek
 ### Week 1
