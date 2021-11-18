@@ -16,8 +16,8 @@
 ### Week 2
 [Dag 6](https://github.com/ROEL2407/frontend-data/wiki/Dag-6-(15-11-2021))<br />
 [Dag 7](https://github.com/ROEL2407/frontend-data/wiki/Dag-7-(16-11-2021))<br />
-[Dag 8]()<br />
-[Dag 9]()<br />
+[Dag 8](https://github.com/ROEL2407/frontend-data/wiki/Dag-8-(17-11-2021))<br />
+[Dag 9](https://github.com/ROEL2407/frontend-data/wiki/Dag-9-(18-11-2021))<br />
 Dag 10: Eindbeoordeling
 
 ## 🎓 Research
