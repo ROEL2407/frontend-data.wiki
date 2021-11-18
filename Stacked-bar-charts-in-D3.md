@@ -16,8 +16,10 @@ naar
     .padding(0.02);
 ```
 
-Hierna heb ik meedere functies zoals ``` .stack() ``` of 
+Hierna heb ik meedere functies zoals
 ```
+.stack() 
+// of
 .ticks(5)
 .tickSize(-width, 0, 0)
 ```
