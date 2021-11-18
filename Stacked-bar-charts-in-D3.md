@@ -9,7 +9,8 @@ naar
 of 
 ```js
 .rangeRoundBands([10, width-10], 0.02)
-;```
+;
+```
 naar
 ```js
     .rangeRound([10, width - 10])
