@@ -17,7 +17,7 @@ naar
 ```
 
 Hierna heb ik meedere functies zoals
-```
+```js
 .stack() 
 // of
 .ticks(5)
