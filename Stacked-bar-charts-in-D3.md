@@ -16,8 +16,9 @@ naar
     .padding(0.02);
 ```
 
-Hierna heb ik meedere functies zoals ``` .stack() ``` of ```.ticks(5)
-  .tickSize(-width, 0, 0)
-  .tickFormat( function(d) { return d } );
+Hierna heb ik meedere functies zoals ``` .stack() ``` of 
+```
+.ticks(5)
+.tickSize(-width, 0, 0)
 ```
 op moeten zoeken om te kijken of ik deze nodig had
