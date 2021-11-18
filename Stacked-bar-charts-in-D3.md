@@ -16,11 +16,10 @@ naar
     .padding(0.02);
 ```
 
-Hierna heb ik meedere functies zoals
+Hierna heb ik meedere functies zoals op moeten zoeken om te kijken of ik deze nodig had
 ```js
 .stack() 
 // of
 .ticks(5)
 .tickSize(-width, 0, 0)
 ```
-op moeten zoeken om te kijken of ik deze nodig had
