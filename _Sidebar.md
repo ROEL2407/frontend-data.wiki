@@ -21,4 +21,4 @@
 Dag 10: Eindbeoordeling
 
 ## 🎓 Research
-[Functional Programming]()
+[Color scaling](https://github.com/ROEL2407/frontend-data/wiki/Scale-colors-based-on-type)
